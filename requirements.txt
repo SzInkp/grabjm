@@ -1,0 +1,4 @@
+jmcomic==2.7.15
+requests>=2.32,<3
+beautifulsoup4>=4.12,<5
+Pillow>=11,<14
